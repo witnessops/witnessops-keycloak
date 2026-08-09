@@ -1,3 +1,16 @@
+> **WitnessOps status: PARKED — FORK-PURPOSE DECISION REQUIRED.**
+>
+> This is an upstream-derived Keycloak codebase. Repository evidence does not
+> establish that this fork owns current WitnessOps identity, deployment,
+> release, or operational support. Do not treat it as a canonical WitnessOps
+> authority.
+>
+> A later decision must identify an owner and determine whether a
+> WitnessOps-specific fork or deployment is required. The upstream README
+> follows unchanged.
+
+---
+
 ![Keycloak](https://github.com/keycloak/keycloak-misc/blob/main/logo/logo.svg)
 
 ![GitHub Release](https://img.shields.io/github/v/release/keycloak/keycloak?label=latest%20release)
