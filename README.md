@@ -1,4 +1,13 @@
-> **WitnessOps status: PARKED — FORK-PURPOSE DECISION REQUIRED.** This is an upstream-derived Keycloak codebase. Repository evidence does not establish that this fork owns current WitnessOps identity, deployment, release, or operational support. Do not treat it as a canonical WitnessOps authority. A later wave must identify an owner and decide whether a WitnessOps-specific fork or deployment is required. The upstream README follows unchanged.
+> **WitnessOps status: PARKED — FORK-PURPOSE DECISION REQUIRED.**
+>
+> This is an upstream-derived Keycloak codebase. Repository evidence does not
+> establish that this fork owns current WitnessOps identity, deployment,
+> release, or operational support. Do not treat it as a canonical WitnessOps
+> authority.
+>
+> A later decision must identify an owner and determine whether a
+> WitnessOps-specific fork or deployment is required. The upstream README
+> follows unchanged.
 
 ---
 
